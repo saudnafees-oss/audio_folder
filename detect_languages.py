@@ -5,10 +5,10 @@ from openpyxl import Workbook
 # ===== SETTINGS =====
 AUDIO_FOLDER = r"C:\audio_folder"   # <-- apna folder path
 OUTPUT_EXCEL = "language_results.xlsx"
-MODEL_SIZE = "small"  # tiny / base / smal
+MODEL_SIZE = "small"  # tiny / base 
 # ====================
 
-# Complete Whisper
+
 LANGUAGE_MAP = {
     "af": "Afrikaans",
     "ar": "Arabic",
